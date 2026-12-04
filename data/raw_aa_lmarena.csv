@@ -784,3 +784,33 @@ GPT-6.2 Sol,OpenAI,Artificial-Analysis,AA-Omniscience Index,40.36666666666667,æŒ
 GPT-6.2 Sol,OpenAI,Artificial-Analysis,AA-MLCR,0.372222222222222,0-1,2026-11-18,https://artificialanalysis.ai/models/gpt-6-2-sol
 GPT-6.2 Sol,OpenAI,Artificial-Analysis,FrontierCode-2.0,0.443797727272727,0-1,2026-11-18,https://artificialanalysis.ai/models/gpt-6-2-sol
 GPT-6.2 Sol,OpenAI,Artificial-Analysis,EnterpriseOpsGym,0.2891674127126231,0-1,2026-11-18,https://artificialanalysis.ai/models/gpt-6-2-sol
+Step 5,,Artificial-Analysis,CritPt,47.0,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/critpt-v2-hard
+Step 5,,Artificial-Analysis,HLE,43.5,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/hle-diamond
+Step 5,,Artificial-Analysis,Terminal-Bench 4.0,44.4,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/terminal-bench-4-1
+Step 5,,Artificial-Analysis,FrontierCode-2.0,25.1,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+Step 5,,Artificial-Analysis,TB-Science,22.9,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Step 5,,Artificial-Analysis,AutomationBench-AA,65.5,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/automationbench-aa
+Step 5,,Artificial-Analysis,GDPval-AA,17.8,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/gdp-pdf
+Step 5,,Artificial-Analysis,AA-MLCR,32.8,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/mlcr-aa
+Step 5,,Artificial-Analysis,MMMU-Pro,76.0,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/mmmu-pro
+Step 5,,Artificial-Analysis,AA-Omniscience Index,50.1,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/omniscience-accuracy
+Step 5,,Artificial-Analysis,Code2Video-Elo,1017,Elo,2026-12-03,https://artificialanalysis.ai/evaluations/code2video-aa
+Amazon Ergo,,Artificial-Analysis,CritPt,38.0,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/critpt-v2-hard
+Amazon Ergo,,Artificial-Analysis,HLE,20.5,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/hle-diamond
+Amazon Ergo,,Artificial-Analysis,Terminal-Bench 4.0,49.0,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/terminal-bench-4-1
+Amazon Ergo,,Artificial-Analysis,FrontierCode-2.0,28.8,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+Amazon Ergo,,Artificial-Analysis,TB-Science,19.5,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Amazon Ergo,,Artificial-Analysis,AutomationBench-AA,69.0,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/automationbench-aa
+Amazon Ergo,,Artificial-Analysis,GDPval-AA,16.2,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/gdp-pdf
+Amazon Ergo,,Artificial-Analysis,AA-MLCR,30.6,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/mlcr-aa
+Amazon Ergo,,Artificial-Analysis,AA-Omniscience Index,34.0,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/omniscience-accuracy
+Gemini 4 Neon,,Artificial-Analysis,CritPt,60.5,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/critpt-v2-hard
+Gemini 4 Neon,,Artificial-Analysis,HLE,71.3,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/hle-diamond
+Gemini 4 Neon,,Artificial-Analysis,Terminal-Bench 4.0,63.6,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/terminal-bench-4-1
+Gemini 4 Neon,,Artificial-Analysis,FrontierCode-2.0,44.4,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/frontiercode-2-0
+Gemini 4 Neon,,Artificial-Analysis,TB-Science,70.0,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/terminal-bench-science
+Gemini 4 Neon,,Artificial-Analysis,AutomationBench-AA,79.3,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/automationbench-aa
+Gemini 4 Neon,,Artificial-Analysis,GDPval-AA,28.0,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/gdp-pdf
+Gemini 4 Neon,,Artificial-Analysis,AA-MLCR,31.7,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/mlcr-aa
+Gemini 4 Neon,,Artificial-Analysis,AA-Omniscience Index,60.5,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/omniscience-accuracy
+Gemini 4 Neon,,Artificial-Analysis,MMMU-Pro,71.3,0-100,2026-12-03,https://artificialanalysis.ai/evaluations/mmmu-pro

@@ -1,4 +1,4 @@
-﻿模型,公司,来源,类别,原始分,量纲,数据日期,URL
+模型,公司,来源,类别,原始分,量纲,数据日期,URL
 GLM-5.3,智谱,Z.ai官方,DeepSWE v1.1,66.9,0-100,2026-08-14,https://z.ai/blog/glm-5.3
 GLM-5.3,智谱,Z.ai官方,NL2Repo,58.0,0-100,2026-08-14,https://z.ai/blog/glm-5.3
 GLM-5.3,智谱,Z.ai官方,FrontierSWE,78.1,0-100,2026-08-14,https://z.ai/blog/glm-5.3
@@ -183,3 +183,32 @@ ERNIE-5.5-Flash-Preview,百度,百度官方,BrowseComp,87.4,0-100,2026-11-11,htt
 ERNIE-5.5-Flash-Preview,百度,百度官方,HLE w/ (no tools),46.4,0-100,2026-11-11,https://ernie.baidu.com/release/ernie-5-5-flash-preview/
 ERNIE-5.5-Flash-Preview,百度,百度官方,AA-Omniscience-Public,25.2,0-100,2026-11-11,https://ernie.baidu.com/release/ernie-5-5-flash-preview/
 ERNIE-5.5-Flash-Preview,百度,百度官方,AA-LCR v1.1,79.0,0-100,2026-11-11,https://ernie.baidu.com/release/ernie-5-5-flash-preview/
+MiniMax M4,MiniMax,MiniMax官方,FrontierCode-2.0,33.0,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Terminal-Bench 4.1,56.6,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,SWE-Marathon v1.1,44.0,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,SWE-SWEEP,3.9,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,FrontierSWE v2,38.8,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,ProgramBench,40.0,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,NL2Repo,44.3,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Vibe Code Bench,76.4,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Code++ Internal,50.3,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Code Arena (WebDev),1725,Elo,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Design Arena,1440,Elo,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Terminal-Bench-Science 0.1,42.9,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,FrontierCS2 (FCI),46.6,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,PMP_hard,85.5,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,FrontierRSI v1.1,15.8,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,PostTrainBench,38.2,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,RSI-Infra Bench,22.5,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Agent Arena,1194,指数,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Vals Index v2.2,61.7,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,GDPv1.0,5.3,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,OSWorld 2.1,80.0,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Analog Design Bench,88.7,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Razavi-Bench,94.3,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Finance Agent v2,66.7,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Vols Finance Index,63.7,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Frontier Finance,64.1,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,EMBR Tool Bench,75.5,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,Tax Agent Bench,44.5,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+MiniMax M4,MiniMax,MiniMax官方,YC-Bench,2.9,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83

@@ -1,4 +1,4 @@
-﻿模型,公司,开源,数据日期,备注
+模型,公司,开源,数据日期,备注
 Claude-Fable-5.1,,否,,
 Claude-Opus-5.5,,否,,
 Claude-Sonnet-5.5,,否,,
@@ -44,4 +44,12 @@ Qwen4-Max,阿里,否,2026-11-16,Qwen4 代首款旗舰（API-only，Qwen 旗舰�
 Hy4 flash,腾讯,是,2026-11-16,Hy4 轻量多模态档（220B 总参含 64B Engram / 12B 激活·1M 上下文·原生图文输入·>150tps）；官方 11-16 发布，权重 11-19 已在 Hugging Face 开源（Tencent Hy License，据 Plotly 11-19/20 实测文）。证据=腾讯官方发布页附录 9 项公开基准（HLE-w/tools 55.2 / TB4.0 19.2 / DeepSWE 64.6 / ProgramBench 16.0 / APEX-Agents 63.1 / AutomationBench 52.2 / OSWorld 2.1 68.1 / MMMU-Pro 75.8 / ZeroBench-main 45.8），全部厂商自报渠道、「仅第三方」口径整体排除；WorkIndex 内部任务集无公开基准口径、不映射 [v0.43 订正：开源 否→是、参数 224B→220B；9 项分数经二次核实无误；5 维推理值已补]
 GPT-6.2 Astra,OpenAI,否,2026-11-18,GPT-6.2 代旗舰（Max 档）；AA 一手页正文写 Released November 17 2026（JSON releaseDate=2026-11-18 为上游异常占位、不采用）；AA 8 项实测：TB4.0 0.6414/TB-Science 0.7810/MMMU-Pro 0.8948/AutomationBench 0.7725/Omni 50/AA-MLCR 0.3944/FrontierCode-2.0 0.4538/EnterpriseOpsGym 0.2990；isOpenWeights=False
 GPT-6.2 Sol,OpenAI,否,2026-11-18,GPT-6.2 代次旗舰（Max 档）；AA 一手页正文写 Released November 17 2026（JSON releaseDate 同上异常、不采用）；AA 8 项实测：TB4.0 0.6010/TB-Science 0.6762/AutomationBench 0.7128/Omni 40.37/AA-MLCR 0.3722/FrontierCode-2.0 0.4438/EnterpriseOpsGym 0.2892；isOpenWeights=False
-ERNIE-5.5-Flash-Preview,百度,是,2026-11-11,"文心 5.5 Flash Preview（OpenRouter ID baidu/ernie-5.5-flash-preview）；280B 总参/14B 激活 MoE·1M 上下文·Apache 2.0（11-23 权重上架 HF/ModelScope）；纯文本模型，官方明示图片维结构性不适用；官方称后训练中间 checkpoint、仍在训练；证据=百度官方发布页附录评测表 20 项（AA-Omniscience-Public 属新基线 public 子集、口径不可混，留档不映射）；对比列竞品分按「厂商自报只收自家型号」不收 [v0.44]"
+ERNIE-5.5-Flash-Preview,百度,是,2026-11-11,"文心 5.5 Flash Preview（OpenRouter ID baidu/ernie-5.5-flash-preview）；280B 总参/14B 激活 MoE·1M 上下文·Apache 2.0（11-23 权重上架 HF/ModelScope）；纯文本模型，官方明示图片维结构性不适用；官方称后训练中间 checkpoint、仍在训练；证据=百度官方发布页附录评测表 20 项（AA-Omniscience-Public 属新基线 public 子集、口径不可混，留档不映射）；对比列竞品分按「厂商自报只收自家型号」不收 [v0.44]
+Gemini 4 Neon,Google,否,2026-11-18,Gemini 4 系中端旗舰（xhigh 档），11-18 发布、AA 收录；1M 上下文·原生图文音视频输入；AA 智能指数 61（xhigh，v5.0.x 新基线留档不映射）；证据=AA 独立评测 11 项（TrustTheBench 转录 2026-12-03 快照，来源 URL 指向 AA 一手 evaluations 页）；仅第三方口径完整保留 [v0.45]
+Step 5,阶跃星辰,否,2026-12-01,Step 5 Preview 的正式版（新开一册、不覆盖 Preview）；约 600B 总参/27B 激活 MoE·1M 上下文·原生图文输入·五档推理强度；AA 智能指数 40（Preview 29）；证据=AA 独立评测 11 项（TrustTheBench 转录 2026-12-03 快照，来源 URL 指向 AA 一手 evaluations 页） [v0.45]
+Amazon Ergo,Amazon,是,2026-12-01,AWS re:Invent 2026 发布，AWS 首款自研开放权重模型（自定义许可：年营收超 2000 万美元的托管服务商需另签协议）；1.1T 总参/55B 激活 MoE·1M 上下文·图文输入；AA 智能指数 38；证据=AA 独立评测 9 项（TrustTheBench 转录 2026-12-03 快照，来源 URL 指向 AA 一手 evaluations 页）；厂商自报的 DeepSWE 74.2/TB4.0 46.2 等只收自家型号 [v0.45]"""
+MiniMax M4,MiniMax,未确认,2026-12-03,2.74T 总参/66B 激活 MoE·1M 上下文·原生多模态；权重承诺未来几周开放（截至 12-04 未放）→开源标未确认；证据=官方公众号《MiniMax M4：算力约束下的智能前沿》30 项基准表（2026-12-03，署名 IO）自家列，厂商自报渠道整体排除于「仅第三方」口径；AA 尚未收录该模型 [v0.45]
+GLM-5.4,智谱,未确认,2026-11-23,首个 Loop Transformer 旗舰（750B 基座·28 层循环两轮）·1M 上下文·原生多模态；官方称等效 2-3T 级智能（无第三方支撑）；API 已开放、权重计划开源未放；官方仅给两两对比胜率图与 30B 对照消融表，无可映射 8 维的旗舰绝对分 →名册待定、无入账证据 [v0.45]
+Gemini 4 Neon,Google,否,2026-11-18,Gemini 4 系中端旗舰（xhigh 档），11-18 发布；1M 上下文·原生图文音视频输入；AA 智能指数 61（新基线留档不映射）；证据=AA 独立评测 11 项（TrustTheBench 转录 2026-12-03 快照，URL 指向 AA 一手 evaluations 页）[v0.45]
+Step 5,阶跃星辰,否,2026-12-01,Step 5 Preview 的正式版（新开一册，不覆盖 Preview）；约 600B 总参/27B 激活 MoE·1M 上下文·原生图文输入；AA 智能指数 40（Preview 29）；证据=AA 独立评测 11 项（TrustTheBench 转录 2026-12-03 快照，URL 指向 AA 一手 evaluations 页）[v0.45]
+Amazon Ergo,Amazon,是,2026-12-01,AWS re:Invent 2026 发布，AWS 首款自研开放权重模型（自定义许可：年营收超 2000 万美元的托管服务商需另签协议）；1.1T 总参/55B 激活 MoE·1M 上下文·图文输入；AA 智能指数 38；证据=AA 独立评测 9 项（TrustTheBench 转录 2026-12-03 快照，URL 指向 AA 一手 evaluations 页）；厂商自报分数只收自家型号 [v0.45]
