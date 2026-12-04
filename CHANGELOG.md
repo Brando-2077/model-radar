@@ -2,6 +2,17 @@
 
 本项目的主要变更记录。格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)；版本号遵循语义化版本。
 
+## [Unreleased]
+
+### Added
+
+- **v0.45.0 近两周新模型入库**（2026-12-04，用户指令「整理近两周各大厂发布的模型数据，更新最新版本」）：46→51 模型。含 Gemini 4 Neon（Google 11-18，用户确认纳入）、Step 5（阶跃 12-01）、Amazon Ergo（AWS 12-01）、MiniMax M4（12-03）四款有分入库，GLM-5.4（智谱 11-23）名册待定。详见 `data/数据源与采集说明.md` 2026-12-04 节。
+
+### Changed
+
+- 全池位次分随 5 个新模型重算：证据 1318→1375、计分族 85→86、计分覆盖 325→345 格；场景 Top3 因池子扩大移动（代码开发场景 Claude-Fable-5.2 88.8 / GPT-6.2 Astra 83.5 / Gemini 4 Carbon 79.1）。
+- **来源清单收录 LLMBoard（llmboard.ai）**：作为聚合/资讯站登记进 `data/数据源与采集说明.md`「采用榜单清单」与「定位与交叉核对源 / 模型能力资讯源」，**只作定位与交叉核对、永不直接入分**。同时补记 DataLearner、Artificial Analysis 两个 ERNIE 5.5 Flash 单模型页作为实测入口——三站中仅 AA 是一手计分源；LLMBoard 与 DataLearner 的 11 项 ERNIE 基准分逐位一致，判为同源转述（推断），不作多来源互证。纯文档变更，分数与账本零改动。
+
 ## [0.44.0] - 2026-11-27
 
 ### Added

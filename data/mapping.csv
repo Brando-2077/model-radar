@@ -191,3 +191,32 @@ Artificial-Analysis,APEX-Agents,Agent与工具调用,APEX-Agents,v0.38 Qwen4-Max
 百度官方,HLE w/ (no tools),推理与知识,HLE,百度官方发布页附录评测表 2026-11-11；只收自家型号，对比列竞品分不收；† test-only 子集，与 HLE 同族（参照 DeepSeek官方 †44.0 取主值先例）
 百度官方,AA-Omniscience-Public,,,有意不映射：AA-Omniscience 新基线 public 子集 + 百度自跑 harness，与 AA-Omni指数 旧基线量纲不可混（§2.5 冻结）；留档不入族
 百度官方,AA-LCR v1.1,长文本,AA-LCR,百度官方发布页附录评测表 2026-11-11；只收自家型号，对比列竞品分不收；v1.1 held-out 200 子集，与 AA-LCR 同族（参照酥悠沫转录先例）
+MiniMax官方,FrontierCode-2.0,代码,FrontierCode-2.0,与 AA FrontierCode-2.0 同基准同族
+MiniMax官方,Terminal-Bench 4.1,Agent与工具调用,TB4.1,与 AA/Gemini 官方 TB4.1 同族
+MiniMax官方,SWE-Marathon v1.1,代码,SWE-Marathon,与 Z.ai 官方 SWE-Marathon 同族
+MiniMax官方,SWE-SWEEP,代码,SWE-sweep,与 AA/Google 同族
+MiniMax官方,FrontierSWE v2,代码,FrontierSWE-2,与 Anthropic 官方 FrontierSWE v2 同族
+MiniMax官方,ProgramBench,代码,ProgramBench,与 DeepSeek/Z.ai 官方 ProgramBench 同族
+MiniMax官方,NL2Repo,代码,NL2Repo,与 Z.ai 官方 NL2Repo 同族
+MiniMax官方,PostTrainBench,代码,PostTrainBench,与 Z.ai 官方 PostTrainBench 同族
+MiniMax官方,Terminal-Bench-Science 0.1,Agent与工具调用,TB-Science,与 AA TB-Science 同族
+MiniMax官方,Design Arena,图片与制图,DesignArena-Elo,与 LMArena Design Arena 同族
+MiniMax官方,OSWorld 2.1,Agent与工具调用,OSWorld-2.1-Full,同基准同族
+MiniMax官方,Vibe Code Bench,代码,VibeCodeBench-M4,M4 厂商自报版，无同族对照，n=1 留档
+MiniMax官方,Code Arena (WebDev),代码,CodeArenaWebDev-M4,M4 厂商自报 Elo，与其他来源 DesignArena/WebDev 分族
+MiniMax官方,Agent Arena,Agent与工具调用,AgentArena-M4,M4 厂商自报指数，与 Arena-Agent-Signal 不同口径，独立族
+MiniMax官方,Analog Design Bench,图片与制图,AnalogDesignBench-M4,模拟电路设计，独立族
+MiniMax官方,Razavi-Bench,图片与制图,RazaviBench-M4,模拟电路推理，独立族
+MiniMax官方,Finance Agent v2,Agent与工具调用,FinanceAgentV2-M4,金融 Agent 独立族
+MiniMax官方,FrontierCS2 (FCI),推理与知识,FrontierCS2-M4,CS 研发独立族
+MiniMax官方,PMP_hard,推理与知识,PMPHard-M4,数学竞赛独立族
+MiniMax官方,FrontierRSI v1.1,推理与知识,FrontierRSI-M4,RSI 独立族
+MiniMax官方,RSI-Infra Bench,代码,RSIInfraBench-M4,训推基础设施优化独立族
+MiniMax官方,EMBR Tool Bench,Agent与工具调用,EMBRToolBench-M4,工具调用独立族
+MiniMax官方,Code++ Internal,代码,CodePlusPlus-M4,内部基准独立族
+MiniMax官方,Vols Finance Index,Agent与工具调用,VolsFinance-M4,金融指数独立族
+MiniMax官方,Tax Agent Bench,Agent与工具调用,TaxAgentBench-M4,税务 Agent 独立族
+MiniMax官方,Frontier Finance,Agent与工具调用,FrontierFinance-M4,金融独立族
+MiniMax官方,YC-Bench,Agent与工具调用,YCBench-M4,创业模拟净资产，独立族
+MiniMax官方,Vals Index v2.2,,,综合指数（GDP 加权），与 AutomationBench 成分重叠，留档不映射
+MiniMax官方,GDPv1.0,,,综合经济价值指数，留档不映射
