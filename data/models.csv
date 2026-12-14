@@ -1,4 +1,4 @@
-模型,公司,开源,数据日期,备注
+﻿模型,公司,开源,数据日期,备注
 Claude-Fable-5.1,,否,,
 Claude-Opus-5.5,,否,,
 Claude-Sonnet-5.5,,否,,
@@ -53,3 +53,4 @@ GLM-5.4,智谱,未确认,2026-11-23,首个 Loop Transformer 旗舰（750B 基座
 Gemini 4 Neon,Google,否,2026-11-18,Gemini 4 系中端旗舰（xhigh 档），11-18 发布；1M 上下文·原生图文音视频输入；AA 智能指数 61（新基线留档不映射）；证据=AA 独立评测 11 项（TrustTheBench 转录 2026-12-03 快照，URL 指向 AA 一手 evaluations 页）[v0.45]
 Step 5,阶跃星辰,否,2026-12-01,Step 5 Preview 的正式版（新开一册，不覆盖 Preview）；约 600B 总参/27B 激活 MoE·1M 上下文·原生图文输入；AA 智能指数 40（Preview 29）；证据=AA 独立评测 11 项（TrustTheBench 转录 2026-12-03 快照，URL 指向 AA 一手 evaluations 页）[v0.45]
 Amazon Ergo,Amazon,是,2026-12-01,AWS re:Invent 2026 发布，AWS 首款自研开放权重模型（自定义许可：年营收超 2000 万美元的托管服务商需另签协议）；1.1T 总参/55B 激活 MoE·1M 上下文·图文输入；AA 智能指数 38；证据=AA 独立评测 9 项（TrustTheBench 转录 2026-12-03 快照，URL 指向 AA 一手 evaluations 页）；厂商自报分数只收自家型号 [v0.45]
+DeepSeek-V4.1-Flash-1214,深度求索,是,2026-12-14,1017 版同代迭代（非新架构）；英伟达+昇腾 950DT 联合训练；API 名仍 deepseek-flash、价格不变；权重 MIT 开源（HF 模型卡一手确认 license: mit；HF/ModelScope 均已上架）· HF 模型卡 + 官方 Change Log 公布 5 项基准均为厂商自报：TB4.1 61.1 / TB-Science 46.5 / SWE-sweep 13.1 / OSWorld V2.1 83.3 / THU-ResearchMath 65.7（清华 65 题私有数学集）；官方对照表另给 1017 同项分：39.2/11.3/4.9/74.9/42.7；截至 12-14 第三方榜（AA/BenchGecko/LLMsRanked）均未收录、无独立复现 [v0.46]

@@ -1,4 +1,4 @@
-模型,公司,来源,类别,原始分,量纲,数据日期,URL
+﻿模型,公司,来源,类别,原始分,量纲,数据日期,URL
 GLM-5.3,智谱,Z.ai官方,DeepSWE v1.1,66.9,0-100,2026-08-14,https://z.ai/blog/glm-5.3
 GLM-5.3,智谱,Z.ai官方,NL2Repo,58.0,0-100,2026-08-14,https://z.ai/blog/glm-5.3
 GLM-5.3,智谱,Z.ai官方,FrontierSWE,78.1,0-100,2026-08-14,https://z.ai/blog/glm-5.3
@@ -212,3 +212,8 @@ MiniMax M4,MiniMax,MiniMax官方,Frontier Finance,64.1,0-100,2026-12-03,https://
 MiniMax M4,MiniMax,MiniMax官方,EMBR Tool Bench,75.5,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
 MiniMax M4,MiniMax,MiniMax官方,Tax Agent Bench,44.5,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
 MiniMax M4,MiniMax,MiniMax官方,YC-Bench,2.9,0-100,2026-12-03,https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83
+DeepSeek-V4.1-Flash-1214,深度求索,DeepSeek官方,Terminal Bench 4.1,61.1,0-100,2026-12-14,https://api-docs.deepseek.com/updates
+DeepSeek-V4.1-Flash-1214,深度求索,DeepSeek官方,Terminal Bench Science 0.1,46.5,0-100,2026-12-14,https://api-docs.deepseek.com/updates
+DeepSeek-V4.1-Flash-1214,深度求索,DeepSeek官方,SWE-sweep,13.1,0-100,2026-12-14,https://api-docs.deepseek.com/updates
+DeepSeek-V4.1-Flash-1214,深度求索,DeepSeek官方,OSWorld V2.1,83.3,0-100,2026-12-14,https://api-docs.deepseek.com/updates
+DeepSeek-V4.1-Flash-1214,深度求索,DeepSeek官方,THU-ResearchMath,65.7,0-100,2026-12-14,https://api-docs.deepseek.com/updates
