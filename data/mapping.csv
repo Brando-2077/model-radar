@@ -1,4 +1,4 @@
-来源,类别,维度,族,备注
+﻿来源,类别,维度,族,备注
 LiveBench,Agentic Coding,Agent与工具调用,LB·Agentic Coding,LiveBench 官方 table_2026_06_25.csv（类内均值）
 LiveBench,Coding,代码,LB·Coding,LiveBench 官方 table_2026_06_25.csv（类内均值）
 LiveBench,Data Analysis,推理与知识,LB·Data Analysis,LiveBench 官方 table_2026_06_25.csv（类内均值）
@@ -220,3 +220,8 @@ MiniMax官方,Frontier Finance,Agent与工具调用,FrontierFinance-M4,金融独
 MiniMax官方,YC-Bench,Agent与工具调用,YCBench-M4,创业模拟净资产，独立族
 MiniMax官方,Vals Index v2.2,,,综合指数（GDP 加权），与 AutomationBench 成分重叠，留档不映射
 MiniMax官方,GDPv1.0,,,综合经济价值指数，留档不映射
+DeepSeek官方,Terminal Bench 4.1,Agent与工具调用,TB4.1,DeepSeek-V4.1-Flash-1214 官方 Change Log 2026-12-14（Claude Code harness）；与 AA/Google/MiniMax 的 TB4.1 同族
+DeepSeek官方,Terminal Bench Science 0.1,Agent与工具调用,TB-Science,同上；与 AA/Google/百度/MiniMax 的 TB-Science 同族
+DeepSeek官方,SWE-sweep,代码,SWE-sweep,同上；与 AA/Google/MiniMax 的 SWE-sweep 同族
+DeepSeek官方,OSWorld V2.1,Agent与工具调用,OSWorld-2.1-Full,同上；官方未标 offline subset，按腾讯 Hy4 flash/MiniMax M4 先例归 Full 集（与 Google/Anthropic 的 offline 子集分族）
+DeepSeek官方,THU-ResearchMath,推理与知识,THU-ResearchMath,清华 65 题研究级数学私有测试集；全池仅 1214 一条、族内 n=1 留档不计分

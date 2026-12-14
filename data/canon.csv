@@ -1,4 +1,4 @@
-榜单名,统一名,备注
+﻿榜单名,统一名,备注
 Claude Fable 5.1,Claude-Fable-5.1,
 Claude Fable 5.1 (max with fallback),Claude-Fable-5.1,带 fallback 的榜单档位，按产品线合并
 Claude Fable 5.1 (max),Claude-Fable-5.1,
@@ -116,3 +116,4 @@ GPT-6.2 Astra (Max),GPT-6.2 Astra,AA 单模型页 name 字段（2026-11-19 入�
 GPT-6.2 Sol (Max),GPT-6.2 Sol,AA 单模型页 name 字段（2026-11-19 入库）
 ERNIE 5.5 Flash Preview,ERNIE-5.5-Flash-Preview,百度官方发布页名
 baidu/ernie-5.5-flash-preview,ERNIE-5.5-Flash-Preview,OpenRouter ID（用户提供的模型标识）
+DeepSeek-V4.1-Flash-1214,DeepSeek-V4.1-Flash-1214,官方版本串（api-docs Change Log 2026-12-14）
